@@ -1,0 +1,366 @@
+================================================================================
+教务综合管理系统 - 代码行数统计报告
+================================================================================
+
+## 总览
+总文件数：230 个
+总代码行数：47,055 行
+
+## 按文件类型统计
+
+文件类型                 文件数        代码行数            占比        
+--------------------------------------------------------------------------------
+Markdown文档           75             25,687 行     54.59%
+HTML模板               100            12,757 行     27.11%
+Python源代码            45              7,607 行     16.17%
+文本文件                 6                 525 行      1.12%
+CSS样式                2                 424 行      0.90%
+批处理脚本                2                  55 行      0.12%
+
+## 详细文件列表
+
+### Markdown文档 (75 个文件，25,687 行)
+
+     986 行  docs\过程性研发文档\03-核心功能实现-20251129-003.md
+     986 行  temp_package\docs\过程性研发文档\03-核心功能实现-20251129-003.md
+     952 行  docs\项目总结报告.md
+     901 行  docs\教务综合管理系统-设计说明书.md
+     801 行  docs\需求分析文档\01-管理员功能需求分析-20251129-001.md
+     801 行  temp_package\docs\需求分析文档\01-管理员功能需求分析-20251129-001.md
+     760 行  docs\过程性研发文档\02-系统设计与架构-20251129-002.md
+     760 行  temp_package\docs\过程性研发文档\02-系统设计与架构-20251129-002.md
+     721 行  temp_package\阿里云部署指南.md
+     716 行  docs\过程性研发文档\01-项目立项与需求分析-20251129-001.md
+     716 行  temp_package\docs\过程性研发文档\01-项目立项与需求分析-20251129-001.md
+     712 行  docs\数据结构的运用文档\01-数据结构设计与应用-20251129-001.md
+     712 行  temp_package\docs\数据结构的运用文档\01-数据结构设计与应用-20251129-001.md
+     592 行  temp_package\答辩PPT内容.md
+     542 行  temp_package\上传文件到服务器指南.md
+     506 行  temp_package\Windows服务器部署步骤.md
+     458 行  docs\数据结构的运用文档\算法分析-20251125-002.md
+     458 行  temp_package\docs\数据结构的运用文档\算法分析-20251125-002.md
+     443 行  docs\过程性研发文档\项目最终完成-20251125-005.md
+     443 行  temp_package\docs\过程性研发文档\项目最终完成-20251125-005.md
+     392 行  temp_package\部署指南.md
+     361 行  temp_package\完整修复说明-20251126.md
+     344 行  用户删除功能说明.md
+     344 行  temp_package\用户删除功能说明.md
+     338 行  temp_package\WinSCP连接问题排查.md
+     330 行  temp_package\数据丢失问题修复指南.md
+     311 行  temp_package\局域网访问指南.md
+     291 行  娱乐功能已添加.md
+     291 行  temp_package\娱乐功能已添加.md
+     289 行  docs\过程性研发文档\项目总结-20251125-004.md
+     289 行  temp_package\docs\过程性研发文档\项目总结-20251125-004.md
+     280 行  移动端优化说明.md
+     280 行  temp_package\移动端优化说明.md
+     268 行  登录界面优化说明.md
+     268 行  temp_package\登录界面优化说明.md
+     261 行  登录界面调整说明.md
+     261 行  temp_package\登录界面调整说明.md
+     255 行  成绩管理系统功能说明.md
+     254 行  新功能已添加.md
+     254 行  docs\README.md
+     254 行  temp_package\新功能已添加.md
+     254 行  temp_package\docs\README.md
+     232 行  校历日历视图更新说明.md
+     232 行  temp_package\校历日历视图更新说明.md
+     226 行  系统全面优化完成.md
+     226 行  temp_package\系统全面优化完成.md
+     209 行  成绩管理系统实现总结.md
+     201 行  校历功能说明.md
+     201 行  temp_package\校历功能说明.md
+     180 行  新功能完成说明.md
+     180 行  temp_package\新功能完成说明.md
+     174 行  批量分配课程功能说明.md
+     174 行  temp_package\批量分配课程功能说明.md
+     160 行  修改密码功能已添加.md
+     160 行  系统公告功能说明.md
+     160 行  temp_package\修改密码功能已添加.md
+     160 行  temp_package\系统公告功能说明.md
+     155 行  课程管理系统升级说明.md
+     155 行  temp_package\课程管理系统升级说明.md
+     149 行  管理员功能已启用.md
+     149 行  temp_package\管理员功能已启用.md
+     144 行  temp_package\所有模板已创建.md
+     139 行  转盘已优化.md
+     139 行  temp_package\转盘已优化.md
+     133 行  查看分配课程功能.md
+     133 行  temp_package\查看分配课程功能.md
+     132 行  管理员分配课程功能说明.md
+     132 行  temp_package\管理员分配课程功能说明.md
+     131 行  批量导入用户功能说明.md
+     131 行  temp_package\批量导入用户功能说明.md
+     120 行  公告功能优化说明.md
+     120 行  temp_package\公告功能优化说明.md
+     106 行  README.md
+     106 行  temp_package\README.md
+     103 行  temp_package\启动成功.md
+
+### HTML模板 (100 个文件，12,757 行)
+
+     319 行  templates\calendar.html
+     319 行  temp_package\templates\calendar.html
+     303 行  templates\student\dashboard.html
+     303 行  temp_package\templates\student\dashboard.html
+     298 行  templates\teacher\dashboard.html
+     298 行  temp_package\templates\teacher\dashboard.html
+     256 行  templates\admin\batch_assign_course.html
+     256 行  temp_package\templates\admin\batch_assign_course.html
+     240 行  templates\student\wheel.html
+     240 行  temp_package\templates\student\wheel.html
+     229 行  templates\teacher\grades.html
+     209 行  templates\register.html
+     209 行  temp_package\templates\register.html
+     207 行  templates\student\entertainment.html
+     207 行  temp_package\templates\student\entertainment.html
+     196 行  templates\admin\users.html
+     196 行  temp_package\templates\admin\users.html
+     192 行  templates\teacher\batch_grades.html
+     191 行  templates\admin\import_users.html
+     191 行  temp_package\templates\admin\import_users.html
+     181 行  templates\teacher\import_grades.html
+     174 行  templates\login.html
+     174 行  temp_package\templates\login.html
+     172 行  templates\admin\system_settings.html
+     172 行  temp_package\templates\admin\system_settings.html
+     155 行  templates\admin\assign_courses.html
+     155 行  temp_package\templates\admin\assign_courses.html
+     146 行  templates\admin\pending_users.html
+     146 行  temp_package\templates\admin\pending_users.html
+     142 行  templates\base.html
+     142 行  temp_package\templates\base.html
+     140 行  templates\student\grades.html
+     140 行  temp_package\templates\student\grades.html
+     135 行  templates\admin\pending_courses.html
+     135 行  temp_package\templates\admin\pending_courses.html
+     134 行  templates\student\profile.html
+     134 行  temp_package\templates\student\profile.html
+     128 行  templates\admin\create_course.html
+     128 行  templates\teacher\add_students_to_course.html
+     128 行  temp_package\templates\admin\create_course.html
+     128 行  temp_package\templates\teacher\add_students_to_course.html
+     116 行  templates\student\my_courses.html
+     116 行  temp_package\templates\student\my_courses.html
+     114 行  templates\admin\create_calendar_event.html
+     114 行  temp_package\templates\admin\create_calendar_event.html
+     113 行  templates\admin\dashboard.html
+     113 行  temp_package\templates\admin\dashboard.html
+     112 行  templates\teacher\profile.html
+     112 行  temp_package\templates\teacher\profile.html
+     111 行  templates\admin\calendar.html
+     111 行  temp_package\templates\admin\calendar.html
+     109 行  templates\teacher\create_course.html
+     109 行  temp_package\templates\teacher\create_course.html
+     104 行  templates\admin\profile.html
+     104 行  temp_package\templates\admin\profile.html
+     103 行  templates\admin\edit_calendar_event.html
+     103 行  temp_package\templates\admin\edit_calendar_event.html
+     102 行  templates\admin\assign_courses_list.html
+     102 行  templates\student\leave_requests.html
+     102 行  temp_package\templates\admin\assign_courses_list.html
+     102 行  temp_package\templates\student\leave_requests.html
+      95 行  templates\teacher\courses.html
+      95 行  temp_package\templates\teacher\courses.html
+      89 行  templates\teacher\add_course.html
+      89 行  temp_package\templates\teacher\add_course.html
+      87 行  templates\student\available_courses.html
+      87 行  temp_package\templates\student\available_courses.html
+      86 行  templates\admin\courses.html
+      86 行  temp_package\templates\admin\courses.html
+      85 行  templates\admin\statistics.html
+      85 行  temp_package\templates\admin\statistics.html
+      81 行  templates\student\announcements.html
+      81 行  temp_package\templates\student\announcements.html
+      78 行  templates\teacher\announcements.html
+      78 行  templates\teacher\edit_course.html
+      78 行  temp_package\templates\teacher\announcements.html
+      78 行  temp_package\templates\teacher\edit_course.html
+      75 行  templates\admin\create_announcement.html
+      75 行  temp_package\templates\admin\create_announcement.html
+      74 行  templates\teacher\attendance.html
+      74 行  temp_package\templates\teacher\attendance.html
+      73 行  templates\admin\create_user.html
+      73 行  temp_package\templates\admin\create_user.html
+      69 行  templates\admin\announcements.html
+      69 行  temp_package\templates\admin\announcements.html
+      67 行  templates\teacher\rewards.html
+      67 行  temp_package\templates\teacher\rewards.html
+      65 行  temp_package\templates\teacher\grades.html
+      48 行  templates\teacher\leave_requests.html
+      48 行  temp_package\templates\teacher\leave_requests.html
+      47 行  templates\admin\change_password.html
+      47 行  templates\student\change_password.html
+      47 行  temp_package\templates\admin\change_password.html
+      47 行  temp_package\templates\student\change_password.html
+      45 行  templates\teacher\change_password.html
+      45 行  temp_package\templates\teacher\change_password.html
+      33 行  templates\student\create_leave_request.html
+      33 行  temp_package\templates\student\create_leave_request.html
+      29 行  templates\teacher\course_students.html
+      29 行  temp_package\templates\teacher\course_students.html
+
+### Python源代码 (45 个文件，7,607 行)
+
+     724 行  routes\teacher.py
+     716 行  routes\admin.py
+     716 行  temp_package\routes\admin.py
+     396 行  comprehensive_test_suite.py
+     357 行  routes\student.py
+     357 行  temp_package\routes\student.py
+     334 行  temp_package\routes\teacher.py
+     307 行  models.py
+     300 行  test_grade_system.py
+     295 行  app.py
+     295 行  temp_package\app.py
+     231 行  count_lines.py
+     226 行  temp_package\models.py
+     173 行  generate_ppt.py
+     165 行  convert_to_word.py
+     155 行  rebuild_database.py
+     155 行  temp_package\rebuild_database.py
+     144 行  update_database_grades.py
+     125 行  demo_grade_management.py
+     124 行  backup_and_restore.py
+     124 行  temp_package\backup_and_restore.py
+     113 行  restore_from_backup.py
+     113 行  temp_package\restore_from_backup.py
+      99 行  update_database.py
+      99 行  temp_package\update_database.py
+      73 行  update_database_approval.py
+      73 行  temp_package\update_database_approval.py
+      66 行  test_all_routes.py
+      66 行  temp_package\test_all_routes.py
+      55 行  check_database.py
+      55 行  temp_package\check_database.py
+      40 行  test_routes.py
+      40 行  temp_package\test_routes.py
+      37 行  gunicorn_config.py
+      37 行  temp_package\gunicorn_config.py
+      32 行  config_production.py
+      32 行  temp_package\config_production.py
+      30 行  test_import.py
+      30 行  temp_package\test_import.py
+      27 行  test_dashboard.py
+      27 行  temp_package\test_dashboard.py
+      21 行  config.py
+      21 行  temp_package\config.py
+       1 行  routes\__init__.py
+       1 行  temp_package\routes\__init__.py
+
+### 文本文件 (6 个文件，525 行)
+
+     356 行  代码统计报告.txt
+     127 行  temp_package\使用说明.txt
+      15 行  requirements_compatible.txt
+      15 行  temp_package\requirements_compatible.txt
+       6 行  requirements.txt
+       6 行  temp_package\requirements.txt
+
+### CSS样式 (2 个文件，424 行)
+
+     212 行  static\css\mobile.css
+     212 行  temp_package\static\css\mobile.css
+
+### 批处理脚本 (2 个文件，55 行)
+
+      28 行  start_production.bat
+      27 行  backup_database.bat
+
+## 核心源代码位置
+
+### Python后端代码
+  - app.py                    # 主应用入口
+  - models.py                 # 数据模型定义
+  - config.py                 # 配置文件
+  - routes/                   # 路由模块（蓝图）
+    ├── admin.py              # 管理员路由
+    ├── teacher.py            # 教师路由
+    └── student.py            # 学生路由
+
+### HTML前端模板
+  - templates/                # 模板目录
+    ├── base.html             # 基础模板
+    ├── login.html            # 登录页面
+    ├── register.html         # 注册页面
+    ├── admin/                # 管理员模板
+    ├── teacher/              # 教师模板
+    └── student/              # 学生模板
+
+### CSS样式文件
+  - static/css/               # 样式目录
+    └── mobile.css            # 移动端样式
+
+### JavaScript脚本
+  - static/js/                # 脚本目录
+
+### 工具脚本
+  - rebuild_database.py       # 数据库重建
+  - update_database.py        # 数据库更新
+  - check_database.py         # 数据库检查
+  - backup_and_restore.py     # 备份恢复
+
+## 完整项目结构
+
+```
+教务综合管理系统/
+├── app.py                          # 主应用（Flask应用入口）
+├── models.py                       # 数据模型（8个数据表）
+├── config.py                       # 配置文件
+├── requirements.txt                # 依赖包列表
+│
+├── routes/                         # 路由模块（蓝图架构）
+│   ├── admin.py                    # 管理员路由（用户、课程、公告等）
+│   ├── teacher.py                  # 教师路由（课程、成绩、考勤等）
+│   └── student.py                  # 学生路由（选课、成绩、考勤等）
+│
+├── templates/                      # HTML模板
+│   ├── base.html                   # 基础模板（导航、布局）
+│   ├── login.html                  # 登录页面
+│   ├── register.html               # 注册页面
+│   ├── admin/                      # 管理员模板（15+页面）
+│   ├── teacher/                    # 教师模板（10+页面）
+│   └── student/                    # 学生模板（10+页面）
+│
+├── static/                         # 静态资源
+│   ├── css/                        # 样式文件
+│   │   └── mobile.css              # 移动端优化样式
+│   ├── js/                         # JavaScript脚本
+│   ├── images/                     # 图片资源
+│   └── avatars/                    # 用户头像
+│
+├── instance/                       # 实例数据
+│   ├── course_system.db            # SQLite数据库
+│   └── backups/                    # 数据库备份
+│
+├── logs/                           # 日志文件
+│   ├── access.log                  # 访问日志
+│   └── error.log                   # 错误日志
+│
+├── docs/                           # 文档目录
+│   ├── 教务综合管理系统-设计说明书.md
+│   └── 过程性研发文档/
+│
+├── 工具脚本/
+│   ├── rebuild_database.py         # 数据库重建脚本
+│   ├── update_database.py          # 数据库更新脚本
+│   ├── check_database.py           # 数据库检查脚本
+│   ├── backup_and_restore.py       # 备份恢复脚本
+│   └── count_lines.py              # 代码统计脚本
+│
+├── 部署文件/
+│   ├── start_production.bat        # Windows启动脚本
+│   ├── gunicorn_config.py          # Gunicorn配置
+│   ├── nginx_config.conf           # Nginx配置
+│   └── course_system.service       # Systemd服务配置
+│
+└── 说明文档/
+    ├── README.md                   # 项目说明
+    ├── 部署指南.md                 # 部署文档
+    ├── 阿里云部署指南.md           # 阿里云部署
+    └── 各功能说明.md               # 功能说明文档
+```
+
+================================================================================
+统计完成
+================================================================================

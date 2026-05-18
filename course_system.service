@@ -1,0 +1,24 @@
+# Systemd服务配置文件
+# 将此文件复制到: /etc/systemd/system/course_system.service
+
+[Unit]
+Description=Course Management System
+After=network.target
+
+[Service]
+Type=notify
+User=username  # 修改为你的用户名
+Group=username  # 修改为你的用户组
+WorkingDirectory=/home/username/course_system  # 修改为你的项目路径
+Environment="PATH=/home/username/course_system/venv/bin"
+Environment="FLASK_ENV=production"
+ExecStart=/home/username/course_system/venv/bin/gunicorn -c gunicorn_config.py app:app
+ExecReload=/bin/kill -s HUP $MAINPID
+KillMode=mixed
+TimeoutStopSec=5
+PrivateTmp=true
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

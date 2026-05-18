@@ -1,0 +1,15 @@
+# 兼容Python 3.14的依赖包版本
+
+# Flask核心
+Flask==3.0.0
+Flask-Login==0.6.3
+Flask-SQLAlchemy==3.1.1
+Werkzeug==3.0.1
+
+# 数据处理（使用最新版本兼容Python 3.14）
+pandas==2.2.0
+numpy==1.26.3
+openpyxl==3.1.2
+
+# 工具库
+python-dateutil==2.8.2
